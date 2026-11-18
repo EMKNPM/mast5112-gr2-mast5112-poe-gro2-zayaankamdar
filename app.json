@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Chef's Menu Manager",
+    "slug": "mast5112-chef-menu-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["android", "ios"],
+    "android": {"package": "com.mast5112.chefmenumanager"},
+    "newArchEnabled": true
+  }
+}
